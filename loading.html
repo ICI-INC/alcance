@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carregando...</title>
+<style>
+  body{
+    margin:0; height:100vh;
+    display:flex; align-items:center; justify-content:center;
+    background:#0a0a0a; flex-direction:column;
+    font-family: sans-serif;
+  }
+  .spinner{
+    width:50px; height:50px;
+    border:5px solid #222;
+    border-top:5px solid #fff;
+    border-radius:50%;
+    animation: girar 1s linear infinite;
+  }
+  @keyframes girar{ to{ transform: rotate(360deg); } }
+  p{ color:#fff; margin-top:15px; letter-spacing:1px; }
+</style>
+</head>
+<body>
+
+<div class="spinner"></div>
+<p>Carregando...</p>
+
+<script>
+  // AQUI VOCÊ MUDA PRA ONDE VAI
+  const paginaDestino = "home.html";
+
+  // carrega por 2 segundos e já joga pra outra página
+  setTimeout(() => {
+    window.location.href = paginaDestino;
+  }, 2000);
+</script>
+
+</body>
+</html>
